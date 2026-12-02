@@ -29,6 +29,7 @@ Sole infrastructure owner across startup and AI production systems—specializin
 
 <!-- NOTES:START -->
 - `2026-12-03` — [Zero-Downtime AWS EKS Migration Checklist](notes/kubernetes/eks-zero-downtime-migration.md)
+- `2026-12-02` — [Keyless AWS Authentication in GitHub Actions via OIDC](notes/devsecops/github-actions-aws-oidc.md)
 <!-- NOTES:END -->
 
 ---
@@ -36,6 +37,6 @@ Sole infrastructure owner across startup and AI production systems—specializin
 ### GitHub Snapshot
 
 <!-- PORTFOLIO:START -->
-- **Public Original Repositories:** 34 (7 Cloud/DevOps focused) · **Total Stars:** 1
-- **Last Synced:** `2026-12-03` via `github-devops-ops`
+- **Public Original Repositories:** 36 (8 Cloud/DevOps focused) · **Total Stars:** 1
+- **Last Synced:** `2026-12-03` via `cloudcraft-runbooks`
 <!-- PORTFOLIO:END -->
