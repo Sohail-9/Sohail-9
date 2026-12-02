@@ -28,8 +28,8 @@ Sole infrastructure owner across startup and AI production systems—specializin
 ### Recent Cloud & DevOps Runbooks
 
 <!-- NOTES:START -->
-- `2026-12-03` — [Zero-Downtime AWS EKS Migration Checklist](notes/kubernetes/eks-zero-downtime-migration.md)
-- `2026-12-02` — [Keyless AWS Authentication in GitHub Actions via OIDC](notes/devsecops/github-actions-aws-oidc.md)
+- `2026-12-03` — [Zero-Downtime AWS EKS Migration Checklist](https://github.com/Sohail-9/cloudcraft-runbooks/blob/main/notes/kubernetes/eks-zero-downtime-migration.md)
+- `2026-12-02` — [Keyless AWS Authentication in GitHub Actions via OIDC](https://github.com/Sohail-9/cloudcraft-runbooks/blob/main/notes/devsecops/github-actions-aws-oidc.md)
 <!-- NOTES:END -->
 
 ---
