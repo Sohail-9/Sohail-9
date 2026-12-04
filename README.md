@@ -28,6 +28,7 @@ Sole infrastructure owner across startup and AI production systems—specializin
 ### Recent Cloud & DevOps Runbooks
 
 <!-- NOTES:START -->
+- `2026-12-04` — [Automated Trivy Container and IaC Scanning in CI](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/devsecops/trivy-iac-container-devsecops.md)
 - `2026-12-03` — [Zero-Downtime AWS EKS Migration Checklist](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/kubernetes/eks-zero-downtime-migration.md)
 - `2026-12-02` — [Modular Terraform Remote State and Locking Pattern](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/terraform/terraform-remote-state-locking.md)
 - `2026-12-02` — [Keyless AWS Authentication in GitHub Actions via OIDC](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/devsecops/github-actions-aws-oidc.md)
