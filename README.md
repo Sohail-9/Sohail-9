@@ -1,6 +1,6 @@
 # Hey, I'm Sohail 👋
 
-**Cloud Engineer | DevOps ** with **4+ years** of experience architecting, automating, and scaling high-availability **AWS** production environments from `0 -> 1`.
+Cloud Engineer | DevOps with **4+ years** of experience architecting, automating, and scaling high-availability **AWS** production environments from `0 -> 1`.
 
 Sole infrastructure owner across startup and AI production systems—specializing in **Kubernetes (EKS)**, containerized workloads (**ECS/Fargate**), modular **Terraform IaC**, automated **CI/CD pipelines**, and embedded cloud security (**DevSecOps**).
 
