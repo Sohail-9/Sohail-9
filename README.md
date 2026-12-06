@@ -1,6 +1,6 @@
 # Hey, I'm Sohail 👋
 
-Cloud Engineer | DevOps with **4+ years** of experience architecting, automating, and scaling high-availability **AWS** production environments from `0 -> 1`.
+**Cloud Engineer | DevOps Engineer** with **4+ years** of experience architecting, automating, and scaling high-availability **AWS** production environments from `0 -> 1`.
 
 Sole infrastructure owner across startup and AI production systems—specializing in **Kubernetes (EKS)**, containerized workloads (**ECS/Fargate**), modular **Terraform IaC**, automated **CI/CD pipelines**, and embedded cloud security (**DevSecOps**).
 
@@ -29,10 +29,10 @@ Sole infrastructure owner across startup and AI production systems—specializin
 
 <!-- NOTES:START -->
 - `2026-12-06` — [EKS Golden Signals with Prometheus and Grafana](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/observability/prometheus-grafana-eks-golden-signals.md)
+- `2026-12-06` — [AWS Cost Governance and FinOps Guardrails](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/aws/aws-cost-governance-finops.md)
 - `2026-12-05` — [Cloudflare Workers Edge Routing for Multi-Runtime Origins](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/cloudflare/cloudflare-workers-multi-runtime-edge.md)
 - `2026-12-04` — [Automated Trivy Container and IaC Scanning in CI](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/devsecops/trivy-iac-container-devsecops.md)
 - `2026-12-03` — [Zero-Downtime AWS EKS Migration Checklist](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/kubernetes/eks-zero-downtime-migration.md)
-- `2026-12-02` — [Modular Terraform Remote State and Locking Pattern](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/terraform/terraform-remote-state-locking.md)
 <!-- NOTES:END -->
 
 ---
