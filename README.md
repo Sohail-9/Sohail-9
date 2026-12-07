@@ -28,11 +28,11 @@ Sole infrastructure owner across startup and AI production systems—specializin
 ### Recent Cloud & DevOps Runbooks
 
 <!-- NOTES:START -->
+- `2026-12-07` — [AWS WAFv2 and ALB Rate-Based Rules for API Protection](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/aws/aws-alb-waf-rate-limiting-shield.md)
 - `2026-12-06` — [EKS Golden Signals with Prometheus and Grafana](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/observability/prometheus-grafana-eks-golden-signals.md)
 - `2026-12-06` — [AWS Cost Governance and FinOps Guardrails](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/aws/aws-cost-governance-finops.md)
 - `2026-12-05` — [Cloudflare Workers Edge Routing for Multi-Runtime Origins](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/cloudflare/cloudflare-workers-multi-runtime-edge.md)
 - `2026-12-04` — [Automated Trivy Container and IaC Scanning in CI](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/devsecops/trivy-iac-container-devsecops.md)
-- `2026-12-03` — [Zero-Downtime AWS EKS Migration Checklist](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/kubernetes/eks-zero-downtime-migration.md)
 <!-- NOTES:END -->
 
 ---
