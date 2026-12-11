@@ -28,11 +28,11 @@ Sole infrastructure owner across startup and AI production systems—specializin
 ### Recent Cloud & DevOps Runbooks
 
 <!-- NOTES:START -->
+- `2026-12-11` — [Migrating EKS Workloads from IRSA to EKS Pod Identity](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/kubernetes/eks-irsa-pod-identity-least-privilege.md)
 - `2026-12-11` — [VPC Flow Logs Triage with Amazon Athena Partition Projection](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/aws/aws-vpc-flow-logs-athena-triage.md)
 - `2026-12-10` — [Zero-Downtime RDS Credential Rotation with AWS Secrets Manager](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/devsecops/aws-secrets-manager-rotation-lambda.md)
 - `2026-12-09` — [Scheduled Terraform Drift Detection in GitHub Actions](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/terraform/terraform-drift-detection-ci.md)
 - `2026-12-08` — [EKS Karpenter NodePool Consolidation and Spot Fallback](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/kubernetes/eks-karpenter-node-consolidation.md)
-- `2026-12-07` — [AWS WAFv2 and ALB Rate-Based Rules for API Protection](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/aws/aws-alb-waf-rate-limiting-shield.md)
 <!-- NOTES:END -->
 
 ---
