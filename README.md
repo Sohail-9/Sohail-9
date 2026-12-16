@@ -1,31 +1,55 @@
-# Hey, I'm Sohail 👋
 
-**Cloud Engineer | DevOps Engineer** with **4+ years** of experience architecting, automating, and scaling high-availability **AWS** production environments from `0 -> 1`.
+<div align="center">
 
-Sole infrastructure owner across startup and AI production systems—specializing in **Kubernetes (EKS)**, containerized workloads (**ECS/Fargate**), modular **Terraform IaC**, automated **CI/CD pipelines**, and embedded cloud security (**DevSecOps**).
+<img src="./assets/cloud-control-plane.gif" width="100%" alt="Sohail — Cloud Engineer">
 
----
+[Production Engineering](#production-engineering) ·
+[Infrastructure Stack](#infrastructure-stack) ·
+[Engineering Journal](#engineering-journal)
 
-### Production Track Record
+</div>
 
-- **Multi-Runtime Cloud Deployment Platform:** Architected an automated deployment engine across **AWS ECS/Fargate**, **AWS Lambda**, **Cloudflare Workers**, **BullMQ/Redis**, and serverless **PostgreSQL**.
-- **Zero-Downtime AWS EKS Migration:** Spearheaded a zero-downtime migration to **AWS EKS** using modular **Terraform** and **GitHub Actions** CI/CD, sustaining **99.9% production uptime**.
-- **Cloud Security & Cost Optimization:** Enforced least-privilege **IAM**, **OIDC** keyless pipeline authentication, automated container/IaC security scanning (**Trivy**), and AWS cost governance.
+## Cloud Engineering
 
----
+Cloud Engineer with **4+ years of experience** architecting, automating, securing, and scaling high-availability AWS production environments from `0 → 1`.
 
-### Core Tech Stack
+End-to-end infrastructure ownership across startup and AI production systems, specializing in **Cloud Architecture, Kubernetes, Infrastructure as Code, CI/CD, and DevSecOps**.
+
+## Production Engineering
+
+### Multi-Runtime Cloud Deployment Platform
+
+<img src="./assets/cloud-topology.gif" width="100%" alt="Multi-runtime cloud architecture">
+
+Architected an automated deployment engine supporting containerized, serverless, and edge workloads across **AWS ECS/Fargate, AWS Lambda, Cloudflare Workers, BullMQ/Redis, and PostgreSQL**.
+
+### Zero-Downtime Kubernetes Migration
+
+Spearheaded a production migration to **Amazon EKS** using modular Terraform and GitHub Actions, sustaining **99.9% production uptime**.
+
+### Secure Infrastructure Delivery
+
+<img src="./assets/secure-delivery.gif" width="100%" alt="Secure CI/CD pipeline">
+
+Implemented least-privilege IAM, keyless OIDC authentication, automated container and IaC vulnerability scanning, and AWS cost governance.
+
+## Infrastructure Stack
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Cloud & Edge** | AWS (`EKS`, `ECS`, `Fargate`, `EC2`, `VPC`, `IAM`, `Lambda`, `RDS`, `S3`, `CloudWatch`), Cloudflare Workers |
-| **IaC & Containers** | Terraform, Kubernetes, Docker, Helm |
-| **CI/CD & Automation** | GitHub Actions, GitLab CI, Python, Bash |
-| **Security & Observability** | DevSecOps, IAM Hardening, OIDC, Trivy / IaC Scanning, Prometheus, Grafana |
+| Cloud & Edge | AWS EKS, ECS, Fargate, EC2, Lambda, Cloudflare Workers |
+| Networking & Identity | VPC, IAM, OIDC |
+| Infrastructure as Code | Terraform |
+| Container Orchestration | Kubernetes, Docker, Helm |
+| CI/CD | GitHub Actions, GitLab CI |
+| Automation | Python, Bash |
+| Data & Messaging | PostgreSQL, RDS, S3, Redis, BullMQ |
+| Observability | Prometheus, Grafana, CloudWatch |
+| DevSecOps | Trivy, IAM Hardening, IaC Scanning |
 
----
+## Engineering Journal
 
-### Recent Cloud & DevOps Runbooks
+Production-focused infrastructure runbooks, architectural patterns, and operational techniques.
 
 <!-- NOTES:START -->
 - `2026-12-15` — [Distributed Tracing on ECS Fargate with AWS Distro for OpenTelemetry](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/observability/opentelemetry-ecs-xray-tracing.md)
@@ -35,10 +59,18 @@ Sole infrastructure owner across startup and AI production systems—specializin
 - `2026-12-10` — [Zero-Downtime RDS Credential Rotation with AWS Secrets Manager](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/devsecops/aws-secrets-manager-rotation-lambda.md)
 <!-- NOTES:END -->
 
----
+[Explore the Engineering Knowledge Base →](https://github.com/Sohail-9/0day-to-prod-aws)
 
-### GitHub Snapshot
+## Open Source Footprint
 
 <!-- PORTFOLIO:START -->
 - **Public Original Repositories:** 37 (8 Cloud/DevOps focused) · **Total Stars:** 1
 <!-- PORTFOLIO:END -->
+
+---
+
+<div align="center">
+
+**Build for scale. Engineer for failure. Automate relentlessly.**
+
+</div>
