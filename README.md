@@ -28,11 +28,11 @@ Sole infrastructure owner across startup and AI production systems—specializin
 ### Recent Cloud & DevOps Runbooks
 
 <!-- NOTES:START -->
+- `2026-12-25` — [Envelope Encryption with AWS KMS Customer Managed Keys](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/devsecops/aws-kms-cmk-envelope-encryption.md)
 - `2026-12-24` — [Keyless CloudFormation Deployments with GitHub Actions OIDC](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/aws/cloudformation-oidc-stack-deploy.md)
 - `2026-12-15` — [Distributed Tracing on ECS Fargate with AWS Distro for OpenTelemetry](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/observability/opentelemetry-ecs-xray-tracing.md)
 - `2026-12-13` — [Reducing AWS Lambda Cold Starts with Graviton2 and Provisioned Concurrency](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/aws/aws-lambda-cold-start-snapstart-arm64.md)
 - `2026-12-11` — [Migrating EKS Workloads from IRSA to EKS Pod Identity](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/kubernetes/eks-irsa-pod-identity-least-privilege.md)
-- `2026-12-11` — [VPC Flow Logs Triage with Amazon Athena Partition Projection](https://github.com/Sohail-9/0day-to-prod-aws/blob/main/notes/aws/aws-vpc-flow-logs-athena-triage.md)
 <!-- NOTES:END -->
 
 ---
