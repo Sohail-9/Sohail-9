@@ -1,8 +1,14 @@
 # Hey, I'm Sohail 👋
 
-**Cloud Engineer | DevOps Engineer** with **4+ years** of experience architecting, automating, and scaling high-availability **AWS** production environments from `0 -> 1`.
+**AI Engineer | Cloud Engineer | FDE** with **4+ years** of experience across applied AI and cloud engineering. I work with LLMs, RAG, agentic AI, and AI infrastructure alongside high-availability **AWS** production systems.
 
 Sole infrastructure owner across startup and AI production systems—specializing in **Kubernetes (EKS)**, containerized workloads (**ECS/Fargate**), modular **Terraform IaC**, automated **CI/CD pipelines**, and embedded cloud security (**DevSecOps**).
+
+---
+
+### Selected AI Project
+
+**[AI Agents](https://github.com/Sohail-9/ai-agents):** A software development assistant for full-stack tasks, combining multi-model routing, sandboxed execution, and real-time streaming.
 
 ---
 
@@ -18,6 +24,7 @@ Sole infrastructure owner across startup and AI production systems—specializin
 
 | Domain | Technologies |
 | :--- | :--- |
+| **AI & Applications** | LLMs, RAG, Agentic AI, MCP, Python, Node.js |
 | **Cloud & Edge** | AWS (`EKS`, `ECS`, `Fargate`, `EC2`, `VPC`, `IAM`, `Lambda`, `RDS`, `S3`, `CloudWatch`), Cloudflare Workers |
 | **IaC & Containers** | Terraform, Kubernetes, Docker, Helm |
 | **CI/CD & Automation** | GitHub Actions, GitLab CI, Python, Bash |
